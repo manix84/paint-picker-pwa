@@ -1,0 +1,132 @@
+:global(*) { box-sizing: border-box; }
+:global(body) {
+  margin: 0;
+  background: #f7f3e9;
+  color: #263a30;
+  font: 1rem/1.5 system-ui, sans-serif;
+}
+:global(button), .file {
+  min-height: 46px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #a6aa94;
+  border-radius: 8px;
+  padding: .55rem .9rem;
+  background: #fffdf7;
+  color: #263a30;
+  font: inherit;
+  font-weight: 650;
+  cursor: pointer;
+}
+:global(button:active), .file:active { filter: brightness(.92); }
+:global(button:disabled) { opacity: .55; cursor: default; }
+:global(:focus-visible), .file:focus-within { outline: 3px solid #a85332; outline-offset: 3px; }
+:global(a) { color: #285743; }
+:global(p) { margin: 0 0 .85rem; }
+.shell { width: min(1120px, calc(100% - 2rem)); margin: auto; }
+.header {
+  display: flex;
+  align-items: center;
+  gap: .65rem;
+  padding: 1rem 0;
+  border-bottom: 1px solid #d6d3c3;
+  font-weight: 750;
+  small { margin-left: auto; font-weight: 500; }
+}
+.mark { padding: .2rem .45rem; border-radius: 6px; background: #30483c; color: #f7f3e9; }
+.hero {
+  padding: clamp(1.7rem, 5vw, 3.75rem) 0 .75rem;
+  h1 { font: 500 clamp(3rem, 8vw, 6rem)/.92 Georgia, serif; letter-spacing: -.055em; margin: 0 0 1rem; }
+  > p { max-width: 37ch; }
+}
+.actions { display: flex; flex-wrap: wrap; gap: .55rem; }
+.primary { color: #fffdf7; background: #30483c; border-color: #30483c; }
+.file {
+  position: relative;
+  input { position: absolute; inset: 0; width: 100%; opacity: 0; cursor: pointer; }
+}
+.notice { min-height: 1.5em; margin-top: .65rem; }
+.workspace { display: grid; gap: 1rem; align-items: start; }
+.panel { background: #fffdf7; border: 1px solid #d6d3c3; border-radius: 16px; min-width: 0; }
+.inner { padding: 1rem; }
+.panel > p.inner { margin-bottom: 0; }
+.panel h2 { font: 500 2rem/1.1 Georgia, serif; margin: 0 0 1rem; }
+.wallpaper, .panel video, .preview img { width: 100%; height: auto; display: block; }
+.wallpaper, .panel video { border-radius: 15px 15px 0 0; }
+.wallpaper { border-radius: 15px; }
+.panel video { max-height: 65vh; background: #22322a; }
+.preview {
+  display: block;
+  position: relative;
+  width: 100%;
+  padding: 0;
+  min-height: 0;
+  border: 0;
+  border-radius: 15px 15px 0 0;
+  overflow: hidden;
+  cursor: crosshair;
+}
+.target {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  width: 25px;
+  height: 25px;
+  border: 2px solid white;
+  border-radius: 50%;
+  box-shadow: 0 0 0 1px black, inset 0 0 0 1px black;
+  pointer-events: none;
+}
+.palette { border-bottom: 1px solid #ddd8ca; padding-bottom: .8rem; margin-bottom: 1rem; overflow-wrap: anywhere; }
+.palette p { font-size: .9rem; }
+.palettePicker {
+  display: grid;
+  gap: .3rem;
+  margin-bottom: .65rem;
+  font-weight: 650;
+  select {
+    min-width: 0;
+    min-height: 46px;
+    padding: .35rem .55rem;
+    border: 1px solid #a6aa94;
+    border-radius: 8px;
+    background: #fffdf7;
+    color: inherit;
+    font: inherit;
+  }
+}
+.palette .shopHelp { margin: .65rem 0 0; }
+.matches { padding-inline-start: 1.6rem; }
+.swatchRow { position: relative; padding-left: 3.35rem; min-height: 48px; margin-bottom: .5rem; overflow-wrap: anywhere; }
+.swatch { position: absolute; left: 0; top: 2px; width: 42px; height: 42px; border-radius: 8px; border: 1px solid #263a3050; }
+.warning { color: #783619; }
+.panel textarea { width: 100%; min-height: 7rem; margin-top: .65rem; }
+.shell footer { max-width: 65ch; padding: 1.2rem 0 2rem; color: #45564a; }
+.install {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .35rem 1rem;
+  padding: .7rem .85rem;
+  border: 1px solid #d6d3c3;
+  border-radius: 12px;
+  background: #fffdf7;
+  font-size: .9rem;
+  summary { cursor: pointer; min-height: 44px; line-height: 44px; font-weight: 650; }
+  details[open] { flex-basis: 100%; }
+  p { margin: 0 0 .5rem; }
+}
+@media (max-width: 480px) {
+  .hero .actions {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    > .primary { grid-column: 1 / -1; }
+  }
+  .workspace { gap: .75rem; }
+  .workspace video { max-height: 46svh; object-fit: contain; }
+  .panel select { font-size: 1rem; }
+}
+@media (min-width: 760px) {
+  .workspace { grid-template-columns: 1.4fr 1fr; }
+  .inner { padding: 1.25rem; }
+}

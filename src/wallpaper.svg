@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="560" viewBox="0 0 840 560">
+  <defs>
+    <pattern id="paper" width="140" height="140" patternUnits="userSpaceOnUse">
+      <rect width="140" height="140" fill="#e9d8b8"/>
+      <path d="M22 140Q109 99 96 18M111 140Q86 105 108 80" fill="none" stroke="#30483c" stroke-width="3"/>
+      <path d="M66 113Q21 115 29 79Q65 78 66 113M90 83Q50 75 56 45Q89 48 90 83M97 106Q105 74 133 76Q131 103 97 106M94 59Q103 26 126 39Q125 59 94 59" fill="#657452"/>
+      <g fill="#b96859">
+        <ellipse cx="95" cy="18" rx="11" ry="16"/>
+        <ellipse cx="83" cy="27" rx="13" ry="9" transform="rotate(27 83 27)"/>
+        <ellipse cx="106" cy="25" rx="13" ry="9" transform="rotate(-27 106 25)"/>
+        <path d="M27 59Q10 40 24 33Q33 33 36 40Q41 30 49 35Q61 46 27 59"/>
+      </g>
+      <g fill="#c4924c"><circle cx="95" cy="26" r="6"/><circle cx="16" cy="108" r="4"/><circle cx="123" cy="118" r="5"/></g>
+      <path d="M0 69Q18 61 17 73Q12 86 0 77M140 69Q129 75 140 77" fill="#74888c"/>
+    </pattern>
+  </defs>
+  <rect width="840" height="560" fill="url(#paper)"/>
+</svg>
