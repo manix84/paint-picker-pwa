@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "name": "Wallpaper demo palette",
+  "dataType": "demo",
+  "source": "Original fictional swatches created for Paint Picker.",
+  "shades": [
+    {"id":"cream","name":"Paper Linen","code":"DEMO-01","brand":"Paint Picker demo","hex":"#e9d8b8"},
+    {"id":"leaf","name":"Olive Leaf","code":"DEMO-02","brand":"Paint Picker demo","hex":"#657452"},
+    {"id":"rose","name":"Clay Rose","code":"DEMO-03","brand":"Paint Picker demo","hex":"#b96859"},
+    {"id":"gold","name":"Golden Pollen","code":"DEMO-04","brand":"Paint Picker demo","hex":"#c4924c"},
+    {"id":"dark","name":"Forest Ink","code":"DEMO-05","brand":"Paint Picker demo","hex":"#30483c"},
+    {"id":"blue","name":"Rainwashed Blue","code":"DEMO-06","brand":"Paint Picker demo","hex":"#74888c"}
+  ]
+}
